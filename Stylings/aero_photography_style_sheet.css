@@ -75,6 +75,10 @@
 		display: flex;
 	}
 	
+	div a:hover {
+		color: #74E4FF;
+	}
+	
 	p {
 		padding: 10px;
 		line-height: 1.5;
